@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.healthytracker.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.example.healthytracker.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.healthytracker.app-debug-37:/drawable_card_background.xml.flat",
+        "source": "com.example.healthytracker.app-main-39:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.example.healthytracker.app-debug-37:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.healthytracker.app-main-39:/drawable/ic_launcher_foreground.xml"
+    }
+]
